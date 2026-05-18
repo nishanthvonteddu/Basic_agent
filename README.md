@@ -1,6 +1,12 @@
 # MCP Research Agent
 
+
 ![MCP Research Agent Banner](assets/mcp-research-agent-banner.png)
+
+
+> **Learning Project Notice**
+>
+> This is a basic learning project intended to demonstrate the MCP workflow and agent-tool interaction pattern. It is a good starting point for experimentation, but it should be iterated on, tested, secured, and extended before being used in a professional or production environment.
 
 ## Overview
 
